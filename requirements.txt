@@ -1,0 +1,6 @@
+chromadb
+cryptography
+ollama
+pypdf
+requests
+sentence-transformers
